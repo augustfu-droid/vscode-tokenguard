@@ -1,0 +1,162 @@
+{
+  "name": "tokenguard-vscode",
+  "displayName": "TokenGuard — AI Token Budget, Cost & Secret Guard",
+  "description": "Live status-bar token & USD cost estimator for Claude, Gemini, GPT & DeepSeek, instant secret-leak diagnostics, and 1-click XML/Markdown repo context packer.",
+  "version": "1.0.0",
+  "publisher": "kestrel-devtools",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "galleryBanner": {
+    "color": "#0b0f17",
+    "theme": "dark"
+  },
+  "homepage": "https://augustfu-droid.github.io/tokenguard-mcp/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/augustfu-droid/vscode-tokenguard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/augustfu-droid/vscode-tokenguard/issues"
+  },
+  "engines": {
+    "vscode": "^1.85.0",
+    "node": ">=20.0.0"
+  },
+  "categories": [
+    "Linters",
+    "Programming Languages",
+    "Other"
+  ],
+  "keywords": [
+    "ai",
+    "tokens",
+    "llm",
+    "cursor",
+    "windsurf",
+    "claude",
+    "gemini",
+    "mcp",
+    "context-packer",
+    "secret-scanner",
+    "token-counter",
+    "cost-estimator"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./src/extension.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "icon": "node scripts/generate-icon.js",
+    "banner": "python scripts/generate-banner.py",
+    "package": "npx --yes @vscode/vsce package --no-dependencies -o dist/tokenguard-vscode-1.0.0.vsix"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "tokenguard.openHub",
+        "title": "TokenGuard: Open Action Hub"
+      },
+      {
+        "command": "tokenguard.scanWorkspace",
+        "title": "TokenGuard: Scan Workspace Token & Cost Breakdown"
+      },
+      {
+        "command": "tokenguard.packContext",
+        "title": "TokenGuard: Pack Repo Context Bundle (XML / Markdown)"
+      },
+      {
+        "command": "tokenguard.copyActiveFilePack",
+        "title": "TokenGuard: Copy Active File / Selection as AI Context"
+      },
+      {
+        "command": "tokenguard.selectModel",
+        "title": "TokenGuard: Select Cost Model (Claude / Gemini / GPT / DeepSeek)"
+      },
+      {
+        "command": "tokenguard.scanSecrets",
+        "title": "TokenGuard: Audit Workspace for Leaked Keys & Budget Gate (Pro)"
+      },
+      {
+        "command": "tokenguard.copyMcpConfig",
+        "title": "TokenGuard: Copy tokenguard-mcp@1.0.1 MCP Config"
+      },
+      {
+        "command": "tokenguard.activatePro",
+        "title": "TokenGuard: Activate Pro License / View Status"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "tokenguard.copyActiveFilePack",
+          "group": "navigation@100"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "tokenguard.packContext",
+          "group": "navigation@100"
+        },
+        {
+          "command": "tokenguard.scanWorkspace",
+          "group": "navigation@101"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "TokenGuard",
+      "properties": {
+        "tokenguard.model": {
+          "type": "string",
+          "default": "claude-sonnet-4",
+          "enum": [
+            "claude-sonnet-4",
+            "claude-opus-4",
+            "claude-haiku-3.5",
+            "gemini-2.5-pro",
+            "gemini-2.5-flash",
+            "gpt-4.1",
+            "gpt-4.1-mini",
+            "o3",
+            "deepseek-v3",
+            "deepseek-r1"
+          ],
+          "description": "Default LLM model used to estimate input cost and context window usage in the status bar."
+        },
+        "tokenguard.tokenBudget": {
+          "type": "integer",
+          "default": 32000,
+          "minimum": 500,
+          "maximum": 1000000,
+          "description": "Default maximum token budget when packing repository context bundles."
+        },
+        "tokenguard.maxFileTokensWarning": {
+          "type": "integer",
+          "default": 25000,
+          "minimum": 1000,
+          "description": "Emit an editor information diagnostic when an open file exceeds this token count."
+        },
+        "tokenguard.packFormat": {
+          "type": "string",
+          "default": "xml",
+          "enum": [
+            "xml",
+            "md"
+          ],
+          "description": "Default output format when packing repository context bundles."
+        },
+        "tokenguard.scanSecretsOnEdit": {
+          "type": "boolean",
+          "default": true,
+          "description": "Highlight accidental AWS, GitHub, OpenAI/Anthropic, Google, Stripe/Creem, and private key leaks in open editors."
+        },
+        "tokenguard.enableStatusBar": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show live active-file and workspace token/USD cost estimates in the bottom status bar."
+        }
+      }
+    }
+  }
+}
