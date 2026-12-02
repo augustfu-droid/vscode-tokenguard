@@ -44,6 +44,12 @@ TokenGuard brings the zero-dependency local engine of [`tokenguard-mcp`](https:/
 
 ---
 
+### Companion Tool: Agent Usage Radar (`npx agent-usage-radar scan`)
+
+Need to audit **actual historical token usage, cache hit rates & AIGC credits** across Codex, Claude Code, Antigravity, Hermes (WSL2), Cursor & Cline/Roo? Check out [`augustfu-droid/agent-usage-radar`](https://github.com/augustfu-droid/agent-usage-radar) ([npm](https://www.npmjs.com/package/agent-usage-radar) · [Live Benchmark](https://kestreldevtools.site/radar.html)).
+
+---
+
 ## Privacy & Security
 
 - **100% local code scanning**: Your source code, diffs, and packed context bundles never leave your machine.
