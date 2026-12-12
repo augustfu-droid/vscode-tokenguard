@@ -6,7 +6,7 @@ const os = require('node:os');
 const path = require('node:path');
 
 const DEFAULT_CHECKOUT_URL = process.env.TOKENGUARD_CHECKOUT_URL
-  || 'https://augustfu-droid.github.io/tokenguard-mcp/';
+  || 'https://kestreldevtools.site/#software';
 
 const DEFAULT_LICENSE_API = process.env.TOKENGUARD_LICENSE_API
   || 'https://creem-license-proxy.kestrel-devtools.workers.dev';
