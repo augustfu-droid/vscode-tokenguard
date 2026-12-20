@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 — 2026-12-20
+
+- Added Dec 2026 flagship LLM pricing catalog (`Claude Sonnet 5.5`, `Claude Fable 5.2`, `GPT-6.3 Astra`, `GPT-6.2 Sol`, `Gemini 4 Carbon`, `Gemini 4 Hydrogen`, `DeepSeek V4 Pro`, `DeepSeek V4.1 Flash`, `Qwen4-Max`, `GLM-5.4`, `Kimi K3.1 Pro`, `MiniMax M4`, `Grok 4.7`) while keeping all legacy aliases compatible.
+- Pointed default Pro checkout & companion links to `kestreldevtools.site/#software` (supporting Card, Apple Pay & Alipay) and `Agent Usage Radar` / `RulesLint` (Official MCP Registry).
+
 ## 1.0.0 — 2026-11-27
 
 - Initial release of **TokenGuard** for VS Code, Cursor, Windsurf, and Open VSX editors.

@@ -185,6 +185,12 @@ test('pricing, formatting, and icon generator produce valid outputs', () => {
   assert.equal(formatUsd(0.0042), '$0.0042');
   const cost = estimateCostUsd(100_000, 0, 'claude-sonnet-4');
   assert.equal(cost.totalCostUsd, 0.3);
+  const dec2026 = estimateCostUsd(100_000, 10_000, 'claude-sonnet-5.5');
+  assert.equal(dec2026.model, 'claude-sonnet-5.5');
+  assert.equal(dec2026.totalCostUsd, 0.3);
+  assert.equal(estimateCostUsd(100_000, 0, 'gpt-6.3-astra').totalCostUsd, 0.8);
+  assert.equal(estimateCostUsd(100_000, 0, 'gemini-4-carbon').totalCostUsd, 0.4);
+  assert.equal(estimateCostUsd(100_000, 0, 'deepseek-v4-pro').totalCostUsd, 0.132);
 
   const png = renderIconPng(128);
   assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');

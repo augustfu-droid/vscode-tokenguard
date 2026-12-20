@@ -2,7 +2,7 @@
   "name": "tokenguard-vscode",
   "displayName": "TokenGuard — AI Token Budget, Cost & Secret Guard",
   "description": "Live status-bar token & USD cost estimator for Claude, Gemini, GPT & DeepSeek, instant secret-leak diagnostics, and 1-click XML/Markdown repo context packer.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "publisher": "kestrel-devtools",
   "license": "MIT",
   "icon": "media/icon.png",
@@ -10,7 +10,7 @@
     "color": "#0b0f17",
     "theme": "dark"
   },
-  "homepage": "https://augustfu-droid.github.io/tokenguard-mcp/",
+  "homepage": "https://kestreldevtools.site/#software",
   "repository": {
     "type": "git",
     "url": "https://github.com/augustfu-droid/vscode-tokenguard.git"
@@ -49,7 +49,7 @@
     "test": "node --test test/*.test.js",
     "icon": "node scripts/generate-icon.js",
     "banner": "python scripts/generate-banner.py",
-    "package": "npx --yes @vscode/vsce package --no-dependencies -o dist/tokenguard-vscode-1.0.0.vsix"
+    "package": "npx --yes @vscode/vsce package --no-dependencies -o dist/tokenguard-vscode-1.1.0.vsix"
   },
   "contributes": {
     "commands": [
@@ -79,7 +79,7 @@
       },
       {
         "command": "tokenguard.copyMcpConfig",
-        "title": "TokenGuard: Copy tokenguard-mcp@1.0.1 MCP Config"
+        "title": "TokenGuard: Copy tokenguard-mcp MCP Config"
       },
       {
         "command": "tokenguard.activatePro",
@@ -109,8 +109,21 @@
       "properties": {
         "tokenguard.model": {
           "type": "string",
-          "default": "claude-sonnet-4",
+          "default": "claude-sonnet-5.5",
           "enum": [
+            "claude-sonnet-5.5",
+            "claude-fable-5.2",
+            "gpt-6.3-astra",
+            "gpt-6.2-sol",
+            "gemini-4-carbon",
+            "gemini-4-hydrogen",
+            "deepseek-v4-pro",
+            "deepseek-v4.1-flash",
+            "qwen4-max",
+            "glm-5.4",
+            "kimi-k3.1-pro",
+            "minimax-m4",
+            "grok-4.7",
             "claude-sonnet-4",
             "claude-opus-4",
             "claude-haiku-3.5",

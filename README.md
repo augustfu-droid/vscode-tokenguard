@@ -6,8 +6,8 @@
 
 TokenGuard brings the zero-dependency local engine of [`tokenguard-mcp`](https://www.npmjs.com/package/tokenguard-mcp) straight into VS Code, Cursor, Windsurf, and VSCodium — **100% locally with zero runtime dependencies and zero telemetry**.
 
-- **Install directly via `.vsix`:** [Download `tokenguard-vscode-1.0.0.vsix` from GitHub Releases](https://github.com/augustfu-droid/vscode-tokenguard/releases/latest)
-- **CLI & MCP Server (`npx`):** [`tokenguard-mcp` on npm](https://www.npmjs.com/package/tokenguard-mcp) · [Website & ROI Calculator](https://augustfu-droid.github.io/tokenguard-mcp/)
+- **Install directly via `.vsix`:** [Download latest `.vsix` from GitHub Releases](https://github.com/augustfu-droid/vscode-tokenguard/releases/latest)
+- **CLI & MCP Server (`npx`):** [`tokenguard-mcp` on npm](https://www.npmjs.com/package/tokenguard-mcp) · [Live 2026 Token Cost Calculator](https://kestreldevtools.site/calc.html) · [Kestrel DevTools Suite](https://kestreldevtools.site/#software)
 
 ---
 
@@ -15,7 +15,7 @@ TokenGuard brings the zero-dependency local engine of [`tokenguard-mcp`](https:/
 
 ### 1. Live Status Bar Token & Cost Meter *(Free MIT)*
 - Instant BPE-calibrated token estimate (code- & CJK-aware) for the **active file** and **current selection**.
-- Live **USD single-pass input cost** across 10 major 2026 models (`Claude Sonnet 4`, `Claude Opus 4`, `Claude Haiku 3.5`, `Gemini 2.5 Pro`, `Gemini 2.5 Flash`, `GPT-4.1`, `GPT-4.1 Mini`, `OpenAI o3`, `DeepSeek V3`, `DeepSeek R1`).
+- Live **USD single-pass input cost** across 20+ Dec 2026 flagship & legacy models (`Claude Sonnet 5.5`, `Claude Fable 5.2`, `GPT-6.3 Astra`, `GPT-6.2 Sol`, `Gemini 4 Carbon`, `Gemini 4 Hydrogen`, `DeepSeek V4 Pro`, `DeepSeek V4.1 Flash`, `Qwen4-Max`, `GLM-5.4`, `Kimi K3.1 Pro`, `MiniMax M4`, `Grok 4.7`, plus legacy aliases).
 - Background `.gitignore`-aware workspace scan showing total repository tokens right in the status bar.
 
 ### 2. Instant Secret-Leak & Context-Bloat Diagnostics *(Free Live Editor · Pro Workspace Audit)*
@@ -34,19 +34,21 @@ TokenGuard brings the zero-dependency local engine of [`tokenguard-mcp`](https:/
 - Auto-skips lockfiles, `node_modules`, binaries, and `.gitignore` targets.
 - Copies straight to clipboard or opens in a preview tab ready to paste into Claude, Cursor, or ChatGPT.
 
-### 4. Built-In `tokenguard-mcp@1.0.1` Setup + Shared Pro License
+### 4. Built-In `tokenguard-mcp` Setup + Shared Pro License
 - Click the status bar item (`TokenGuard: Open Action Hub`) to copy a ready-to-paste `mcpServers` JSON snippet for `npx -y tokenguard-mcp mcp`.
-- **Shared Pro License (`$19` one-time, no subscription)**: Activating in either the VS Code extension or the CLI stores your activation in `~/.tokenguard/license.json`, unlocking:
+- **Shared Pro License (`$19` one-time, no subscription — Card / Apple Pay / Alipay)**: Activating in either the VS Code extension or the CLI stores your activation in `~/.tokenguard/license.json`, unlocking:
   - **Skeleton Compression Mode** (60–85% token reduction keeping signatures, types, imports & exports)
   - **Workspace-Wide Secret & Budget Gate Audit** (with SARIF 2.1.0 export option)
 
-[Get TokenGuard Pro ($19 once)](https://augustfu-droid.github.io/tokenguard-mcp/) · [npm (`tokenguard-mcp`)](https://www.npmjs.com/package/tokenguard-mcp) · [GitHub](https://github.com/augustfu-droid/tokenguard-mcp)
+[Get TokenGuard Pro ($19 once)](https://kestreldevtools.site/#software) · [npm (`tokenguard-mcp`)](https://www.npmjs.com/package/tokenguard-mcp) · [GitHub](https://github.com/augustfu-droid/tokenguard-mcp)
 
 ---
 
-### Companion Tool: Agent Usage Radar (`npx agent-usage-radar scan`)
+### Companion Suite by Kestrel DevTools
 
-Need to audit **actual historical token usage, cache hit rates & AIGC credits** across Codex, Claude Code, Antigravity, Hermes (WSL2), Cursor & Cline/Roo? Check out [`augustfu-droid/agent-usage-radar`](https://github.com/augustfu-droid/agent-usage-radar) ([npm](https://www.npmjs.com/package/agent-usage-radar) · [Live Benchmark](https://kestreldevtools.site/radar.html)).
+- **[Agent Usage Radar](https://kestreldevtools.site/radar.html)** (`npx agent-usage-radar ui` · Official MCP Registry): Audit **actual historical token spend, cache hit rates & AIGC credits** across 38+ local AI tools (Codex, Claude Code, Antigravity, Hermes/WSL2, Cursor, Cline/Roo).
+- **[RulesLint](https://kestreldevtools.site/rules.html)** (`npx rules-lint` · Official MCP Registry): Catch hidden Unicode backdoors, bloat & conflicts in `CLAUDE.md`, `AGENTS.md` & `.cursorrules`.
+- **[MCP Bloat Auditor](https://open-vsx.org/extension/kestrel-devtools/mcp-bloat-vscode)** · **[CiteTruth](https://open-vsx.org/extension/kestrel-devtools/cite-truth-vscode)** · **[Free 2026 LLM Cost Calculator](https://kestreldevtools.site/calc.html)**
 
 ---
 

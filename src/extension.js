@@ -26,7 +26,7 @@ const {
 function getConfig(vscode) {
   const cfg = vscode.workspace.getConfiguration('tokenguard');
   return {
-    model: cfg.get('model', 'claude-sonnet-4'),
+    model: cfg.get('model', 'claude-sonnet-5.5'),
     tokenBudget: Number(cfg.get('tokenBudget', 32000)) || 32000,
     maxFileTokensWarning: Number(cfg.get('maxFileTokensWarning', 25000)) || 25000,
     packFormat: cfg.get('packFormat', 'xml') === 'md' ? 'md' : 'xml',
