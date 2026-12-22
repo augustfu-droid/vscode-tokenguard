@@ -41,7 +41,7 @@ TokenGuard brings the zero-dependency local engine of [`tokenguard-mcp`](https:/
   - **Workspace-Wide Secret & Budget Gate Audit** (with SARIF 2.1.0 export option)
 - **How to retrieve & activate your key (3 steps · 3 devices + CI):**
   1. Copy your license key from the **Creem confirmation page** right after checkout (also included in your Creem **receipt email**).
-  2. Lost the email? Sign in to the [Creem customer portal](https://www.creem.io/login) with your checkout email to view your order and key anytime.
+  2. Lost the email? Sign in to the [Creem customer portal](https://www.creem.io/portal/login) with your checkout email to view your order and key anytime.
   3. Paste the key via Command Palette (`TokenGuard: Activate Pro License`) or CLI (`npx tokenguard-mcp activate <KEY>`). Covers up to **3 separate machines** simultaneously (reinstalling on the same machine does not consume a seat; run `npx tokenguard-mcp deactivate` on an old machine before moving to a 4th).
 
 [Get TokenGuard Pro ($19 once)](https://kestreldevtools.site/#software) · [npm (`tokenguard-mcp`)](https://www.npmjs.com/package/tokenguard-mcp) · [GitHub](https://github.com/augustfu-droid/tokenguard-mcp)
