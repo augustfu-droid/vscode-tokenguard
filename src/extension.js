@@ -386,7 +386,7 @@ function createExtensionController(vscode, deps = {}) {
   async function cmdCopyMcpConfig() {
     const snippet = buildMcpConfigSnippet();
     await vscode.env.clipboard.writeText(snippet);
-    await vscode.window.showInformationMessage('Copied tokenguard-mcp@1.0.1 mcpServers JSON to clipboard.');
+    await vscode.window.showInformationMessage('Copied tokenguard-mcp@1.0.3 mcpServers JSON to clipboard.');
     return snippet;
   }
 
@@ -457,7 +457,7 @@ function createExtensionController(vscode, deps = {}) {
         { label: '$(clippy) Copy Active File / Selection Context', description: 'Tagged XML snippet with token count', command: 'tokenguard.copyActiveFilePack' },
         { label: '$(shield) Workspace Secret Leak & Budget Audit (Pro)', description: licenseCache.active ? 'Pro Active' : 'Requires Pro ($19)', command: 'tokenguard.scanSecrets' },
         { label: '$(settings-gear) Switch Cost Model', description: `Current: ${model.label}`, command: 'tokenguard.selectModel' },
-        { label: '$(plug) Copy tokenguard-mcp@1.0.1 MCP Config', description: 'npx -y tokenguard-mcp mcp', command: 'tokenguard.copyMcpConfig' },
+        { label: '$(plug) Copy tokenguard-mcp@1.0.3 MCP Config', description: 'npx -y tokenguard-mcp mcp', command: 'tokenguard.copyMcpConfig' },
         { label: '$(key) Pro License Status / Activate', description: licenseCache.active ? `Active (${licenseCache.provider})` : 'Free MIT Core', command: 'tokenguard.activatePro' },
       ],
       { placeHolder: 'TokenGuard — AI Token Budget, Context Packer & Secret Guard' },
